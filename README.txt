@@ -1,36 +1,22 @@
-# Diabetes Prediction – Kaggle
 
-This repository contains a machine learning solution for a Kaggle binary classification problem aimed at predicting diabetes from tabular medical data.
+Objective
+Predict whether a patient has diabetes using given medical features.
 
-## Objective
+ Model
+- CatBoostClassifier as the main model.
+- Trained on a train-validation split.
 
-The goal of this project is to build an accurate and well-optimized classification model that can predict whether a patient has diabetes based on the provided features.
+ Hyperparameter Optimization
+- Optuna used to tune parameters for best ROC-AUC.
+- Optimized: depth, learning rate, iterations, regularization, bagging temperature.
 
-## Model
+Workflow
+1. Load and prepare dataset
+2. Split into training and validation sets
+3. Train CatBoost model
+4. Optimize hyperparameters with Optuna
+5. Train final model with best parameters
+6. Generate Kaggle submission
 
-* CatBoostClassifier was used as the primary model due to its strong performance on tabular datasets.
-* The model was trained and evaluated using a train-validation split.
-
-## Hyperparameter Optimization
-
-* Optuna was used to automatically tune the model hyperparameters.
-* The optimization process focused on maximizing the ROC-AUC score.
-* Key optimized parameters include depth, learning rate, number of iterations, regularization strength, and bagging temperature.
-
-## Workflow
-
-1. Load and prepare the dataset
-2. Split data into training and validation sets
-3. Train a CatBoost model
-4. Optimize hyperparameters using Optuna
-5. Train the final model with best parameters
-6. Generate predictions for Kaggle submission
-
-## Tools and Libraries
-
-* Python
-* Pandas
-* NumPy
-* Scikit-learn
-* CatBoost
-* Optuna
+Tools
+Python, Pandas, NumPy, Scikit-learn, CatBoost, Optuna
